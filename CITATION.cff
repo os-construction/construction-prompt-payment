@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and link to the source page."
+title: "US construction prompt payment acts (federal, 50 states + DC)"
+abstract: "Payment deadlines owner to prime, prime to sub and sub to sub-tier on public and private construction, with interest terms, statute citations, short statute quotes and verification dates."
+type: dataset
+authors:
+  - name: "Construction OS, Inc. (os.construction)"
+    website: "https://os.construction"
+license: CC-BY-4.0
+url: "https://os.construction/tools/prompt-payment-calculator"
+date-released: "2026-12-01"
+keywords:
+  - prompt payment act
+  - construction law
+  - retainage
+  - subcontractor payment
+  - construction
