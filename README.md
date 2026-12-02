@@ -1,5 +1,7 @@
 # US construction prompt payment acts (federal, 50 states + DC)
 
+Also published on [Hugging Face](https://huggingface.co/datasets/os-construction/construction-prompt-payment) and [Kaggle](https://www.kaggle.com/datasets/osconstruction/us-construction-prompt-payment-acts-by-state); this repository is the canonical copy.
+
 How many days an owner has to pay the prime contractor, and the prime to pay subs and suppliers, on public and private construction work: the payment clock, what starts it, approval windows, interest on late payment, pay-if-paid and attorney-fee rules. One row per jurisdiction and sector (104 rows), each linked to the statute with a short quote from it and the date it was checked.
 
 Try it with your own invoice dates: [prompt payment calculator](https://os.construction/tools/prompt-payment-calculator).
