@@ -1,6 +1,9 @@
 {
   "disclaimer": "General information, not legal advice. The statute and your contract govern; summaries leave out exceptions and statutes change. \"unverified\" means we have not confirmed the state; \"none-found\" means no general statute was found when we looked, not proof that none exists. official=false means the text was read on a free full-text host because the official site did not load.",
   "source": "https://os.construction/tools/prompt-payment-calculator",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "os.construction. (2026). US construction prompt payment acts (federal, 50 states + DC). https://os.construction/tools/prompt-payment-calculator",
   "first_verified": "2026-12-01",
   "last_verified": "2026-12-01",
   "rows": [

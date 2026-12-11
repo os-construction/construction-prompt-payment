@@ -4,6 +4,8 @@
 
 Source: https://os.construction/tools/prompt-payment-calculator
 CSV: https://os.construction/tools/prompt-payment-calculator.csv
+JSON: https://os.construction/tools/prompt-payment-calculator.json
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); credit os.construction and the source URL.
 Verified on 2026-12-01. Public work verified for 50 of 51 jurisdictions; private work for 36. Others say "We have not verified this state yet: check the statute".
 
 The statute and your contract govern. Summaries leave out exceptions and statutes change: read the statute, check for amendments and talk to construction counsel before relying on a date or rate.

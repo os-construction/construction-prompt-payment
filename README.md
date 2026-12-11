@@ -1,18 +1,47 @@
 # US construction prompt payment acts (federal, 50 states + DC)
 
-Also published on [Hugging Face](https://huggingface.co/datasets/os-construction/construction-prompt-payment) and [Kaggle](https://www.kaggle.com/datasets/osconstruction/us-construction-prompt-payment-acts-by-state); this repository is the canonical copy.
-
 How many days an owner has to pay the prime contractor, and the prime to pay subs and suppliers, on public and private construction work: the payment clock, what starts it, approval windows, interest on late payment, pay-if-paid and attorney-fee rules. One row per jurisdiction and sector (104 rows), each linked to the statute with a short quote from it and the date it was checked.
+
+Source page (cite this URL): https://os.construction/tools/prompt-payment-calculator. The same data is served there as CSV and Markdown (JSON at the URL below from the next site release), and this repository is the canonical copy of the files. Also published on [Hugging Face](https://huggingface.co/datasets/os-construction/construction-prompt-payment) and [Kaggle](https://www.kaggle.com/datasets/osconstruction/us-construction-prompt-payment-acts-by-state).
 
 Try it with your own invoice dates: [prompt payment calculator](https://os.construction/tools/prompt-payment-calculator).
 
 ## Files
 
-| File | What it is |
+| File | What it is | Also at |
+| --- | --- | --- |
+| `data/prompt-payment.csv` | Flat table: one row per jurisdiction and sector (public, private) | https://os.construction/tools/prompt-payment-calculator.csv |
+| `data/prompt-payment.json` | Full structure: tiers (owner→prime, prime→sub, sub→sub-tier), approval window, interest, disputes, sources with verbatim quotes, `verified` date | https://os.construction/tools/prompt-payment-calculator.json (from the next site release) |
+| `data/prompt-payment.md` | The same data as readable Markdown, state by state | https://os.construction/tools/prompt-payment-calculator.md |
+
+The site's CSV starts with a byte-order mark and ends with a disclaimer row so it opens cleanly in Excel; the copy here has neither.
+
+## Fields (JSON)
+
+Top level: `disclaimer`, `source`, `license`, `license_url`, `citation`, `first_verified`, `last_verified`, `rows`.
+
+Each row is one jurisdiction:
+
+| Field | Meaning |
 | --- | --- |
-| `data/prompt-payment.csv` | Flat table: one row per jurisdiction and sector (public, private) |
-| `data/prompt-payment.json` | Full structure: tiers (owner→prime, prime→sub, sub→sub-tier), approval window, interest, disputes, sources with verbatim quotes, `verified` date |
-| `data/prompt-payment.md` | The same data as readable Markdown, state by state |
+| `state`, `abbr`, `slug` | Name, postal abbreviation (`US` for federal contracts), anchor on the source page |
+| `federal` | `true` on the federal Prompt Payment Act row |
+| `public`, `private` | One regime each for government-owned and private work (below) |
+| `source_page` | Link to the row on os.construction |
+
+Each regime:
+
+| Field | Meaning |
+| --- | --- |
+| `status` | `verified`, `unverified`, `none-found` or `n/a` (see below) |
+| `scope` | What the statute covers, as we read it |
+| `tiers[]` | One per payment step: `who` (`owner-prime`, `prime-sub`, `sub-sub`), `days`, `dayKind` (`calendar` or `business`), `from` (`invoice`, `approval`, `upstream-payment`, `contract-due-date`, `other`), `fromText`, `plain` (the rule in one sentence), `cite`, `url`, `quote` (short verbatim statute text) |
+| `approval` | Approval or dispute window: `days`, `dayKind`, `plain`, `cite`, `url` |
+| `interest` | Late-payment interest: `kind` (`fixed`, `reference`, `penalty-daily`, `none`), `annualPct`, `monthlyPct`, `dailyPct`, `capPct`, `refAdd` and `refMult` for reference rates (rate = refMult × reference + refAdd), `compounding`, `wholeMonths`, `startsText`, `text` (statute wording), `referenceName` and `referenceUrl` (where the current value is published), `cite`, `url`, `quote` |
+| `dispute`, `payIfPaid`, `fees`, `retainage`, `waivable` | Short summaries where the statute addresses them, else `null` |
+| `official` | `false` when the text was read on a free full-text host because the official site did not load |
+| `sources[]` | Every page read: `{ label, url }` |
+| `notes`, `verified` | Exceptions and caveats; the date the regime was read in the statute text |
 
 ## How to read the status
 
@@ -27,6 +56,7 @@ As of 2026-12-01: federal verified; public work verified in 50 of 51 jurisdictio
 ## Use it
 
 ```bash
+curl -LO https://raw.githubusercontent.com/os-construction/construction-prompt-payment/main/data/prompt-payment.json
 curl -LO https://raw.githubusercontent.com/os-construction/construction-prompt-payment/main/data/prompt-payment.csv
 ```
 
@@ -39,7 +69,20 @@ console.log(ny.public.tiers.map(t => `${t.who}: ${t.plain}`));
 
 ## Cite
 
-os.construction, *US construction prompt payment acts (federal, 50 states + DC)*, https://os.construction/tools/prompt-payment-calculator, CC BY 4.0. See `CITATION.cff`.
+os.construction. (2026). *US construction prompt payment acts (federal, 50 states + DC)*. https://os.construction/tools/prompt-payment-calculator. Data last verified 2026-12-01. CC BY 4.0. See `CITATION.cff`.
+
+Credit os.construction and give the source URL. Plain-text credit is enough; a hyperlink is welcome but not required.
+
+## Versions
+
+Releases are tagged with their publication date. Each regime carries its own `verified` date, and the top level carries `last_verified`.
+
+- **2026-12-11**: first tagged release. Federal, 50 states and DC, public and private work, read in the statute text on 2026-12-01 (`last_verified` 2026-12-01). Adds `license`, `license_url` and `citation` to the JSON and a field reference to this README.
+- 2026-12-02: initial upload (untagged), same rows.
+
+## Maintenance
+
+Every rule is re-read in the statute text at least once a year, and after any amendment reported to us. A changed rule gets a new `verified` date and ships in a new dated release.
 
 ## About
 
@@ -47,4 +90,4 @@ General information, not legal advice. The statute and your contract govern; sum
 
 Found an error, a newer amendment or a missing statute? [Open an issue](https://github.com/os-construction/construction-prompt-payment/issues/new) with the statute link. Corrections from contractors, credit managers and construction attorneys are welcome and are credited.
 
-Related open data: [lien deadlines](https://github.com/os-construction/construction-lien-deadlines) · [retainage rules](https://github.com/os-construction/construction-retainage-rules) · [glossary](https://github.com/os-construction/construction-glossary) · [construction-calcs](https://github.com/os-construction/construction-calcs). Maintained by [os.construction](https://os.construction). Data CC BY 4.0.
+Related open data: [lien deadlines](https://github.com/os-construction/construction-lien-deadlines) · [retainage rules](https://github.com/os-construction/construction-retainage-rules) · [public bond requirements](https://os.construction/resources/little-miller-act-bond-requirements) · [glossary](https://github.com/os-construction/construction-glossary) · [construction-calcs](https://github.com/os-construction/construction-calcs). Maintained by [os.construction](https://os.construction). Data CC BY 4.0.
