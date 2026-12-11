@@ -5,7 +5,7 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "citation": "os.construction. (2026). US construction prompt payment acts (federal, 50 states + DC). https://os.construction/tools/prompt-payment-calculator",
   "first_verified": "2026-12-01",
-  "last_verified": "2026-12-01",
+  "last_verified": "2026-12-11",
   "rows": [
     {
       "state": "Alabama",
@@ -787,10 +787,18 @@
           {
             "label": "HB20-1046 bill page",
             "url": "https://leg.colorado.gov/bills/hb20-1046"
+          },
+          {
+            "label": "C.R.S. Title 38 (2024 official printout): 38-46-101 to 38-46-104",
+            "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-38.pdf"
+          },
+          {
+            "label": "HB26-1311 bill page",
+            "url": "https://leg.colorado.gov/bills/HB26-1311"
           }
         ],
-        "notes": "Searches found no Colorado private prompt payment statute. HB20-1046 (Private Construction Contract Payment Requirements) would have created one but was postponed indefinitely (lost) on Feb 18, 2020. A private retainage law (C.R.S. 38-46-101 et seq.) was mentioned by secondary sources; I did not read it.",
-        "verified": "2026-12-01"
+        "notes": "Searches found no Colorado private prompt payment statute. HB20-1046 (Private Construction Contract Payment Requirements) would have created one but was postponed indefinitely (lost) on Feb 18, 2020. Colorado does cap private retainage at 5% on contracts of $150,000 or more (C.R.S. 38-46-103, read 2026-12-11 in the 2024 official printout), but 38-46-103(2) says that article does not change payment timing. HB 26-1311 (effective Aug. 12, 2026) adds a retainage bond option and no payment deadline.",
+        "verified": "2026-12-11"
       },
       "source_page": "https://os.construction/tools/prompt-payment-calculator#colorado"
     },
@@ -2789,10 +2797,14 @@
           {
             "label": "La. R.S. 9:2784",
             "url": "https://legis.la.gov/Legis/Law.aspx?d=107211"
+          },
+          {
+            "label": "HB 638 (2026), Act 822: bill history and Act text",
+            "url": "https://legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB638&sbi=y"
           }
         ],
-        "notes": "Amended by Acts 2026, No. 822 (shown on the official page). If the owner obtained a loan before the request and timely asked for disbursement, payment is due the later of 35 days after the request or 5 days after the owner gets the loan proceeds (9:2784(G)(2)). The statute says plain 'days'.",
-        "verified": "2026-12-01"
+        "notes": "Rewritten by Acts 2026, No. 822 (HB 638, signed June 8, 2026, effective Aug. 1, 2026; read on legis.la.gov 2026-12-11). Before the Act there was no owner deadline, subs were due payment in 14 days, the penalty was 0.5% a day capped at 15%, and residential work was excluded. The Act does not say whether it applies to contracts signed before Aug. 1, 2026. If the owner obtained a loan before the request and timely asked for disbursement, payment is due the later of 35 days after the request or 5 days after the owner gets the loan proceeds (9:2784(G)(2)). The statute says plain 'days'.",
+        "verified": "2026-12-11"
       },
       "source_page": "https://os.construction/tools/prompt-payment-calculator#louisiana"
     },

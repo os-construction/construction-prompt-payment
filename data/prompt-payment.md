@@ -6,7 +6,7 @@ Source: https://os.construction/tools/prompt-payment-calculator
 CSV: https://os.construction/tools/prompt-payment-calculator.csv
 JSON: https://os.construction/tools/prompt-payment-calculator.json
 License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); credit os.construction and the source URL.
-Verified on 2026-12-01. Public work verified for 50 of 51 jurisdictions; private work for 36. Others say "We have not verified this state yet: check the statute".
+Verified between 2026-12-01 and 2026-12-11. Public work verified for 50 of 51 jurisdictions; private work for 36. Others say "We have not verified this state yet: check the statute".
 
 The statute and your contract govern. Summaries leave out exceptions and statutes change: read the statute, check for amendments and talk to construction counsel before relying on a date or rate.
 
@@ -163,7 +163,7 @@ Source page: https://os.construction/tools/prompt-payment-calculator#california
 
 ### Private work
 
-- No general prompt payment statute found for this kind of work when we checked (2026-12-01). Searches found no Colorado private prompt payment statute. HB20-1046 (Private Construction Contract Payment Requirements) would have created one but was postponed indefinitely (lost) on Feb 18, 2020. A private retainage law (C.R.S. 38-46-101 et seq.) was mentioned by secondary sources; I did not read it.
+- No general prompt payment statute found for this kind of work when we checked (2026-12-11). Searches found no Colorado private prompt payment statute. HB20-1046 (Private Construction Contract Payment Requirements) would have created one but was postponed indefinitely (lost) on Feb 18, 2020. Colorado does cap private retainage at 5% on contracts of $150,000 or more (C.R.S. 38-46-103, read 2026-12-11 in the 2024 official printout), but 38-46-103(2) says that article does not change payment timing. HB 26-1311 (effective Aug. 12, 2026) adds a retainage bond option and no payment deadline.
 
 Source page: https://os.construction/tools/prompt-payment-calculator#colorado
 
@@ -528,9 +528,9 @@ Source page: https://os.construction/tools/prompt-payment-calculator#kentucky
 - **Interest:** a penalty at the rate of one and one-half percent of the unpaid amount per month ([La. R.S. 9:2784(D)](https://legis.la.gov/Legis/Law.aspx?d=107211))
 - **Disputes and withholding:** In a good-faith dispute, the party must still pay the undisputed amount on time. A dispute can include whether the work was properly performed.
 - **Attorney fees:** The court must award court costs and reasonable attorney fees to the prevailing party.
-- **Notes:** Amended by Acts 2026, No. 822 (shown on the official page). If the owner obtained a loan before the request and timely asked for disbursement, payment is due the later of 35 days after the request or 5 days after the owner gets the loan proceeds (9:2784(G)(2)). The statute says plain 'days'.
-- **Sources read:** [La. R.S. 9:2784](https://legis.la.gov/Legis/Law.aspx?d=107211)
-- **Verified:** 2026-12-01
+- **Notes:** Rewritten by Acts 2026, No. 822 (HB 638, signed June 8, 2026, effective Aug. 1, 2026; read on legis.la.gov 2026-12-11). Before the Act there was no owner deadline, subs were due payment in 14 days, the penalty was 0.5% a day capped at 15%, and residential work was excluded. The Act does not say whether it applies to contracts signed before Aug. 1, 2026. If the owner obtained a loan before the request and timely asked for disbursement, payment is due the later of 35 days after the request or 5 days after the owner gets the loan proceeds (9:2784(G)(2)). The statute says plain 'days'.
+- **Sources read:** [La. R.S. 9:2784](https://legis.la.gov/Legis/Law.aspx?d=107211), [HB 638 (2026), Act 822: bill history and Act text](https://legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB638&sbi=y)
+- **Verified:** 2026-12-11
 
 Source page: https://os.construction/tools/prompt-payment-calculator#louisiana
 

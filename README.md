@@ -69,20 +69,20 @@ console.log(ny.public.tiers.map(t => `${t.who}: ${t.plain}`));
 
 ## Cite
 
-os.construction. (2026). *US construction prompt payment acts (federal, 50 states + DC)*. https://os.construction/tools/prompt-payment-calculator. Data last verified 2026-12-01. CC BY 4.0. See `CITATION.cff`.
+os.construction. (2026). *US construction prompt payment acts (federal, 50 states + DC)*. https://os.construction/tools/prompt-payment-calculator. Data last verified 2026-12-11. CC BY 4.0. See `CITATION.cff`.
 
 Credit os.construction and give the source URL. Plain-text credit is enough; a hyperlink is welcome but not required.
 
 ## Versions
 
-Releases are tagged with their publication date. Each regime carries its own `verified` date, and the top level carries `last_verified`.
+Releases are named by the date the data was last verified (`last_verified`).
 
-- **2026-12-11**: first tagged release. Federal, 50 states and DC, public and private work, read in the statute text on 2026-12-01 (`last_verified` 2026-12-01). Adds `license`, `license_url` and `citation` to the JSON and a field reference to this README.
-- 2026-12-02: initial upload (untagged), same rows.
+- **2026-12-11**: Colorado private-work notes re-read in C.R.S. 38-46 (no private prompt-pay statute; 5% retainage cap noted) and Louisiana private work updated for Act 822 of 2026 (La. R.S. 9:2784: 35-day owner payment, 7-day pass-through, 1.5% per month), read on legis.la.gov on 2026-12-11. Adds top-level `license`, `license_url` and `citation`.
+- **2026-12-01**: first release. Federal, 50 states and DC, public and private work, read in the statute text on 2026-12-01.
 
 ## Maintenance
 
-Every rule is re-read in the statute text at least once a year, and after any amendment reported to us. A changed rule gets a new `verified` date and ships in a new dated release.
+Every rule is re-read in the statute text at least once a year, and after any amendment reported to us. A changed rule gets a new `verified` date, and the release takes the new `last_verified` date as its name.
 
 ## About
 
