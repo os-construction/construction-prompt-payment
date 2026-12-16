@@ -1,11 +1,11 @@
 {
-  "disclaimer": "General information, not legal advice. The statute and your contract govern; summaries leave out exceptions and statutes change. \"unverified\" means we have not confirmed the state; \"none-found\" means no general statute was found when we looked, not proof that none exists. official=false means the text was read on a free full-text host because the official site did not load.",
+  "disclaimer": "General information, not legal advice. The statute and your contract govern; summaries leave out exceptions and statutes change. \"unverified\" means we have not confirmed the state; \"none-found\" means no general statute was found when we looked, not proof that none exists. official=false means the text was read on a free full-text host because the official site did not load. Late interest can differ by payment step: use tiers[].interest when it is present, and the regime interest only when it is not.",
   "source": "https://os.construction/tools/prompt-payment-calculator",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "citation": "os.construction. (2026). US construction prompt payment acts (federal, 50 states + DC). https://os.construction/tools/prompt-payment-calculator",
   "first_verified": "2026-12-01",
-  "last_verified": "2026-12-11",
+  "last_verified": "2026-12-16",
   "rows": [
     {
       "state": "Alabama",
@@ -170,7 +170,27 @@
             "plain": "The state or political subdivision pays within 30 calendar days of receiving a compliant payment request. Grant-funded or federally funded work can use 21 days from the later of the request or receipt of the funds.",
             "cite": "AS 36.90.200(a)",
             "url": "https://codes.findlaw.com/ak/title-36-public-contracts/ak-st-sect-36-90-200/",
-            "quote": "within 30 calendar days of the date the state or political subdivision receives a payment request"
+            "quote": "within 30 calendar days of the date the state or political subdivision receives a payment request",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 10.5,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "Not confirmed: the copies we read start owner interest on the 21st calendar day after the required payment date",
+              "text": "an interest rate that is equal to the amount set out in AS 45.45.010(a), which states 10.5 percent a year",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "AS 36.90.200(b); AS 36.90.210(a)(3); AS 45.45.010(a)",
+              "url": "https://codes.findlaw.com/ak/title-45-trade-and-commerce/ak-st-sect-45-45-010/",
+              "quote": "The rate of interest in the state is 10.5 percent a year and no more on money after it is due",
+              "verified": "2026-12-01",
+              "noFigure": "We have not confirmed from the official text when owner interest starts. Read AS 36.90.200(b)."
+            }
           },
           {
             "who": "prime-sub",
@@ -181,7 +201,8 @@
             "plain": "Subcontracts must require the prime to pay the sub within 8 working days after receiving the payment that covers the sub's work.",
             "cite": "AS 36.90.210(a)(1)",
             "url": "https://codes.findlaw.com/ak/title-36-public-contracts/ak-st-sect-36-90-210/",
-            "quote": "within eight working days after receiving payment from which the subcontractor is to be paid"
+            "quote": "within eight working days after receiving payment from which the subcontractor is to be paid",
+            "via": "contract-clause"
           }
         ],
         "approval": {
@@ -201,7 +222,7 @@
           "refAdd": null,
           "refMult": null,
           "wholeMonths": null,
-          "startsText": "See notes on the owner start date. For late payments to subs, from the day after the required payment date.",
+          "startsText": "For late payments to subs, from the day after the required payment date.",
           "text": "an interest rate that is equal to the amount set out in AS 45.45.010(a), which states 10.5 percent a year",
           "referenceName": null,
           "referenceUrl": null,
@@ -547,7 +568,26 @@
             "plain": "The prime pays each sub its share within 7 days after receiving each progress payment, unless otherwise agreed in writing.",
             "cite": "Cal. Bus. & Prof. Code § 7108.5",
             "url": "https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-7108-5/",
-            "quote": "not later than seven days after receipt of each progress payment"
+            "quote": "not later than seven days after receipt of each progress payment",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 24,
+              "monthlyPct": 2,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "After the 7 days run out",
+              "text": "a penalty of 2 percent of the amount due per month for every month that payment is not made",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "Cal. Bus. & Prof. Code § 7108.5(b); Cal. Pub. Cont. Code § 10262.5(a) (State agency contracts)",
+              "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7108.5",
+              "quote": "penalty, payable to the subcontractor, of 2 percent of the amount due per month for every month that payment is not made",
+              "verified": "2026-12-16"
+            }
           },
           {
             "who": "sub-sub",
@@ -558,7 +598,26 @@
             "plain": "A subcontractor must pay its own subs within 7 days after receiving payment, unless otherwise agreed in writing.",
             "cite": "Cal. Bus. & Prof. Code § 7108.5",
             "url": "https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-7108-5/",
-            "quote": "not later than seven days after receipt of each progress payment"
+            "quote": "not later than seven days after receipt of each progress payment",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 24,
+              "monthlyPct": 2,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "After the 7 days run out",
+              "text": "a penalty of 2 percent of the amount due per month for every month that payment is not made",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "Cal. Bus. & Prof. Code § 7108.5(b); Cal. Pub. Cont. Code § 10262.5(a) (State agency contracts)",
+              "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7108.5",
+              "quote": "penalty, payable to the subcontractor, of 2 percent of the amount due per month for every month that payment is not made",
+              "verified": "2026-12-16"
+            }
           }
         ],
         "approval": {
@@ -608,6 +667,14 @@
           {
             "label": "Cal. Code Civ. Proc. § 685.010 (FindLaw)",
             "url": "https://codes.findlaw.com/ca/code-of-civil-procedure/ccp-sect-685-010/"
+          },
+          {
+            "label": "Cal. Bus. & Prof. Code § 7108.5 (official)",
+            "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7108.5"
+          },
+          {
+            "label": "Cal. Pub. Cont. Code § 10262.5 (official)",
+            "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PCC&sectionNum=10262.5"
           }
         ],
         "notes": "leginfo.legislature.ca.gov returned 403; FindLaw pages are current as of Jan 1, 2026. State agency rule (§ 10261.5) counts 30 days from the contractor's request or the engineer's first submittal, requires available funds, and excuses delay from a Controller audit inquiry. The 5% judgment rate in CCP 685.010(a)(2) is for medical and personal debt judgments and does not apply here.",
@@ -708,7 +775,26 @@
             "plain": "Partial payments are authorized at the end of each month or as soon as practicable (no fixed day count). Final settlement is due within 60 days after satisfactory completion and final acceptance.",
             "cite": "C.R.S. § 24-91-103(1)",
             "url": "https://colorado.public.law/statutes/crs_24-91-103",
-            "quote": "within sixty days after the contract is completed satisfactorily and finally accepted"
+            "quote": "within sixty days after the contract is completed satisfactorily and finally accepted",
+            "interest": {
+              "kind": "none",
+              "annualPct": null,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": null,
+              "text": "The statute sets no interest for late payment by the public entity. Its 15% rate covers the contractor and the tiers below it.",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "C.R.S. § 24-91-103(2)",
+              "url": "https://colorado.public.law/statutes/crs_24-91-103",
+              "quote": "the contractor shall pay the subcontractor interest as specified by contract or at the rate of fifteen percent per annum whichever is higher",
+              "verified": "2026-12-16"
+            }
           },
           {
             "who": "prime-sub",
@@ -830,7 +916,28 @@
             "plain": "The general contractor pays subs within 30 days after the state or municipality pays the contractor.",
             "cite": "Conn. Gen. Stat. § 49-41a(a)",
             "url": "https://www.cga.ct.gov/current/pub/chap_847.htm",
-            "quote": "within thirty days after payment to the contractor by the state or a municipality"
+            "quote": "within thirty days after payment to the contractor by the state or a municipality",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 12,
+              "monthlyPct": 1,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "Ten days after the payer receives notice of the claim by registered or certified mail",
+              "text": "interest on the amount due and owing at the rate of one per cent per month, after notice by registered or certified mail",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "Conn. Gen. Stat. § 49-41a(c)",
+              "url": "https://www.cga.ct.gov/current/pub/chap_847.htm",
+              "quote": "for interest on the amount due and owing at the rate of one per cent per month",
+              "verified": "2026-12-16",
+              "noFigure": "The statute starts the payer's liability 10 days after it receives a claim notice sent by registered or certified mail. The calculator does not ask for that date."
+            },
+            "via": "contract-clause"
           },
           {
             "who": "sub-sub",
@@ -841,7 +948,28 @@
             "plain": "Each subcontract must require the sub to pay its own subs within 30 days after it is paid.",
             "cite": "Conn. Gen. Stat. § 49-41a(a)",
             "url": "https://www.cga.ct.gov/current/pub/chap_847.htm",
-            "quote": "within thirty days after such subcontractor receives a payment from the general contractor"
+            "quote": "within thirty days after such subcontractor receives a payment from the general contractor",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 12,
+              "monthlyPct": 1,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "Ten days after the payer receives notice of the claim by registered or certified mail",
+              "text": "interest on the amount due and owing at the rate of one per cent per month, after notice by registered or certified mail",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "Conn. Gen. Stat. § 49-41a(c)",
+              "url": "https://www.cga.ct.gov/current/pub/chap_847.htm",
+              "quote": "for interest on the amount due and owing at the rate of one per cent per month",
+              "verified": "2026-12-16",
+              "noFigure": "The statute starts the payer's liability 10 days after it receives a claim notice sent by registered or certified mail. The calculator does not ask for that date."
+            },
+            "via": "contract-clause"
           }
         ],
         "approval": null,
@@ -895,7 +1023,8 @@
             "plain": "The owner pays within 30 days after the contractor makes a written payment request.",
             "cite": "Conn. Gen. Stat. § 42-158j(a)(1)",
             "url": "https://www.cga.ct.gov/current/pub/chap_742b.htm",
-            "quote": "not later than thirty days after the date any written request for such payment has been made"
+            "quote": "not later than thirty days after the date any written request for such payment has been made",
+            "via": "contract-clause"
           },
           {
             "who": "prime-sub",
@@ -906,7 +1035,8 @@
             "plain": "The contractor pays subs and suppliers within 25 days after receiving the owner's payment.",
             "cite": "Conn. Gen. Stat. § 42-158j(a)(2)",
             "url": "https://www.cga.ct.gov/current/pub/chap_742b.htm",
-            "quote": "not later than twenty-five days after the date the contractor receives payment from the owner."
+            "quote": "not later than twenty-five days after the date the contractor receives payment from the owner.",
+            "via": "contract-clause"
           }
         ],
         "approval": null,
@@ -920,13 +1050,15 @@
           "refAdd": null,
           "refMult": null,
           "wholeMonths": null,
-          "startsText": "After the unpaid party gives notice by registered or certified mail; liability arises 10 days after the notice is received.",
+          "startsText": "From the date the payer receives notice of the claim by registered or certified mail; liability arises 10 days after that",
           "text": "interest on the amount due and owing at the rate of one per cent per month",
           "referenceName": null,
           "referenceUrl": null,
           "cite": "Conn. Gen. Stat. § 42-158j(c)",
           "url": "https://www.cga.ct.gov/current/pub/chap_742b.htm",
-          "quote": "shall be liable for interest on the amount due and owing at the rate of one per cent per month"
+          "quote": "shall be liable for interest on the amount due and owing at the rate of one per cent per month",
+          "noFigure": "The statute counts interest from the date the payer receives a claim notice sent by registered or certified mail, not from the due date. The calculator does not ask for that date.",
+          "verified": "2026-12-16"
         },
         "dispute": "No payment may be withheld from a sub or supplier because of a dispute between the contractor and another party. On demand, the payer must escrow the claim plus interest unless it refuses on listed grounds such as work not substantially performed.",
         "payIfPaid": null,
@@ -1018,7 +1150,8 @@
             "plain": "Contracts must require the owner to pay for satisfactory work within 30 days of the end of the billing period.",
             "cite": "6 Del. C. § 3506(a)(1)",
             "url": "https://delcode.delaware.gov/title6/c035/index.html",
-            "quote": "within 30 days of the end of the billing period"
+            "quote": "within 30 days of the end of the billing period",
+            "via": "contract-clause"
           },
           {
             "who": "prime-sub",
@@ -1029,7 +1162,8 @@
             "plain": "Subcontracts must require the contractor to pay subs and suppliers within 30 days out of amounts paid to it. If the contract is silent, undisputed amounts are due within 15 days of receipt (§ 3507(d)).",
             "cite": "6 Del. C. § 3506(b)(1); § 3507(d)",
             "url": "https://delcode.delaware.gov/title6/c035/index.html",
-            "quote": "within 30 days out of such amounts as are paid to the contractor."
+            "quote": "within 30 days out of such amounts as are paid to the contractor.",
+            "via": "contract-clause"
           }
         ],
         "approval": {
@@ -1106,7 +1240,8 @@
             "plain": "Within 7 days after being paid, the contractor must pay the sub its share or notify the agency and the sub in writing that it is withholding and why.",
             "cite": "D.C. Code § 2-221.02(d)(1)",
             "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-221.02",
-            "quote": "within 7 days of receipt of any amount paid to the contractor by the District agency"
+            "quote": "within 7 days of receipt of any amount paid to the contractor by the District agency",
+            "via": "contract-clause"
           }
         ],
         "approval": null,
@@ -1656,7 +1791,26 @@
             "plain": "Money paid to a public contractor must go to its subs within 10 days after the contractor receives it, if the sub has met the subcontract terms and there is no bona fide dispute.",
             "cite": "HRS 103-10.5(a)",
             "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103/HRS_0103-0010_0005.htm",
-            "quote": "Any money paid to a contractor shall be disbursed to subcontractors within ten days after receipt of the money in accordance with the terms of the subcontract"
+            "quote": "Any money paid to a contractor shall be disbursed to subcontractors within ten days after receipt of the money in accordance with the terms of the subcontract",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 18,
+              "monthlyPct": 1.5,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "On amounts not paid within the 10 days",
+              "text": "a penalty of one and one-half per cent per month on the amounts due that were not timely paid",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "HRS 103-10.5(c)",
+              "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103/HRS_0103-0010_0005.htm",
+              "quote": "a penalty of one and one-half per cent per month shall be imposed upon the outstanding amounts due that were not timely paid by the responsible party",
+              "verified": "2026-12-16"
+            }
           }
         ],
         "approval": null,
@@ -1872,7 +2026,26 @@
             "plain": "The contractor must pay subs and suppliers their share within 15 days after it is paid, or owe them 2% a month extra unless it has reasonable cause.",
             "cite": "50 ILCS 505/9",
             "url": "https://www.ilga.gov/ftp/ILCS/Ch%200050/Act%200505/005005050K9.html",
-            "quote": "fails to make any payment to his subcontractors and material suppliers within 15 days after receipt of payment under the public construction contract, the contractor shall pay to his subcontractors and material suppliers, in addition to the payment due them, interest in the amount of 2% per month"
+            "quote": "fails to make any payment to his subcontractors and material suppliers within 15 days after receipt of payment under the public construction contract, the contractor shall pay to his subcontractors and material suppliers, in addition to the payment due them, interest in the amount of 2% per month",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 24,
+              "monthlyPct": 2,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "From the end of the 15-day period until fully paid, if the payer has no reasonable cause",
+              "text": "interest of 2% per month, calculated from the end of the 15-day period until fully paid",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "50 ILCS 505/9",
+              "url": "https://www.ilga.gov/ftp/ILCS/Ch%200050/Act%200505/005005050K9.html",
+              "quote": "interest in the amount of 2% per month, calculated from the expiration of the 15-day period until fully paid",
+              "verified": "2026-12-16"
+            }
           },
           {
             "who": "sub-sub",
@@ -1883,7 +2056,26 @@
             "plain": "The same 15-day rule and 2% a month interest apply to subs paying their own subs and suppliers down the chain.",
             "cite": "50 ILCS 505/9",
             "url": "https://www.ilga.gov/ftp/ILCS/Ch%200050/Act%200505/005005050K9.html",
-            "quote": "This Section shall also apply to any payments made by subcontractors and material suppliers to their subcontractors and material suppliers and to all payments made to lower tier subcontractors and material suppliers throughout the contracting chain."
+            "quote": "This Section shall also apply to any payments made by subcontractors and material suppliers to their subcontractors and material suppliers and to all payments made to lower tier subcontractors and material suppliers throughout the contracting chain.",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 24,
+              "monthlyPct": 2,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "From the end of the 15-day period until fully paid, if the payer has no reasonable cause",
+              "text": "interest of 2% per month, calculated from the end of the 15-day period until fully paid",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "50 ILCS 505/9",
+              "url": "https://www.ilga.gov/ftp/ILCS/Ch%200050/Act%200505/005005050K9.html",
+              "quote": "interest in the amount of 2% per month, calculated from the expiration of the 15-day period until fully paid",
+              "verified": "2026-12-16"
+            }
           }
         ],
         "approval": {
@@ -2082,7 +2274,26 @@
             "plain": "On State agency building contracts over $200,000, the contractor must pay subs their share within 10 days after receiving each payment.",
             "cite": "IC 5-16-5.5-5",
             "url": "https://codes.findlaw.com/in/title-5-state-and-local-administration/in-code-sect-5-16-5-5-5/",
-            "quote": "Within ten (10) days of the receipt of any payment by the state agency or escrow agent, the contractor or escrow agent shall pay all subcontractors with whom he has contracted their share of the payment"
+            "quote": "Within ten (10) days of the receipt of any payment by the state agency or escrow agent, the contractor or escrow agent shall pay all subcontractors with whom he has contracted their share of the payment",
+            "interest": {
+              "kind": "none",
+              "annualPct": null,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": null,
+              "text": "IC 5-16-5.5-5 states no interest for a late payment to a sub. If the public owner paid the contractor late, IC 5-17-5-4 gives the sub 1% a month, counted after the contractor receives the payment.",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "IC 5-16-5.5-5; 5-17-5-4",
+              "url": "https://codes.findlaw.com/in/title-5-state-and-local-administration/in-code-sect-5-16-5-5-5/",
+              "quote": "the contractor or escrow agent shall pay all subcontractors with whom he has contracted their share of the payment",
+              "verified": "2026-12-01"
+            }
           }
         ],
         "approval": {
@@ -2199,7 +2410,26 @@
             "plain": "The contractor must make a progress or final payment to a sub for satisfactory work no later than 7 days after it is paid for that work.",
             "cite": "Iowa Code 573.12(2)(b)(1)",
             "url": "https://www.legis.iowa.gov/docs/code/573.12.pdf",
-            "quote": "Seven days after the contractor receives payment for that subcontractor's work."
+            "quote": "Seven days after the contractor receives payment for that subcontractor's work.",
+            "interest": {
+              "kind": "none",
+              "annualPct": null,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": null,
+              "text": "The sub gets a share of any interest the owner pays the contractor, in proportion to the payment for the sub's work. The section states no separate rate for a contractor that pays late.",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "Iowa Code 573.12(3)(a)",
+              "url": "https://www.legis.iowa.gov/docs/code/573.12.pdf",
+              "quote": "the contractor shall pay the subcontractor a share of the interest payment proportional to the payment for that subcontractor's work",
+              "verified": "2026-12-16"
+            }
           }
         ],
         "approval": null,
@@ -2287,7 +2517,8 @@
             "plain": "The public owner must pay undisputed amounts, except retainage, within 30 days after receiving a proper pay request, or 45 days if extenuating circumstances exist.",
             "cite": "K.S.A. 16-1903(c)",
             "url": "https://www.ksrevisor.gov/statutes/chapters/ch16/016_019_0003.html",
-            "quote": "payment of amounts due a contractor from an owner, except retainage, shall be made within 30 days after the owner receives a timely, properly completed, undisputed request for payment according to terms of the contract, unless extenuating circumstances exist"
+            "quote": "payment of amounts due a contractor from an owner, except retainage, shall be made within 30 days after the owner receives a timely, properly completed, undisputed request for payment according to terms of the contract, unless extenuating circumstances exist",
+            "via": "contract-clause"
           },
           {
             "who": "prime-sub",
@@ -2397,7 +2628,8 @@
             "plain": "The owner must pay undisputed amounts, except retainage, within 30 days after receiving a proper pay request.",
             "cite": "K.S.A. 16-1803(d)",
             "url": "https://www.ksrevisor.gov/statutes/chapters/ch16/016_018_0003.html",
-            "quote": "payment of amounts due a contractor from an owner, except retainage, shall be made within 30 days after the owner receives a timely, properly completed, undisputed request for payment."
+            "quote": "payment of amounts due a contractor from an owner, except retainage, shall be made within 30 days after the owner receives a timely, properly completed, undisputed request for payment.",
+            "via": "contract-clause"
           },
           {
             "who": "prime-sub",
@@ -2499,7 +2731,8 @@
             "plain": "The public owner must pay undisputed amounts, except retainage, within 30 business days after receiving a proper pay request. Colleges and school boards get 45 business days.",
             "cite": "KRS 371.405(5), (7)",
             "url": "https://apps.legislature.ky.gov/LAW/STATUTES/statute.aspx?id=56548",
-            "quote": "payment of amounts due a contractor from a contracting entity, except retainage, shall be made within thirty (30) business days after the contracting entity receives a timely, properly completed, undisputed request for payment."
+            "quote": "payment of amounts due a contractor from a contracting entity, except retainage, shall be made within thirty (30) business days after the contracting entity receives a timely, properly completed, undisputed request for payment.",
+            "via": "contract-clause"
           },
           {
             "who": "prime-sub",
@@ -2591,7 +2824,8 @@
             "plain": "The owner must pay undisputed amounts, except retainage, within 30 business days after receiving a proper pay request.",
             "cite": "KRS 371.405(5)",
             "url": "https://apps.legislature.ky.gov/LAW/STATUTES/statute.aspx?id=56548",
-            "quote": "payment of amounts due a contractor from a contracting entity, except retainage, shall be made within thirty (30) business days after the contracting entity receives a timely, properly completed, undisputed request for payment."
+            "quote": "payment of amounts due a contractor from a contracting entity, except retainage, shall be made within thirty (30) business days after the contracting entity receives a timely, properly completed, undisputed request for payment.",
+            "via": "contract-clause"
           },
           {
             "who": "prime-sub",
@@ -3038,7 +3272,26 @@
             "plain": "On a State procurement contract, the contractor must pay a sub or supplier any undisputed amount within 10 days after receiving a progress or final payment from the State.",
             "cite": "Md. Code, State Fin. & Proc. §15-226(c)(1)",
             "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gsf&section=15-226&enactments=false",
-            "quote": "within 10 days of receiving a progress or final payment from the State."
+            "quote": "within 10 days of receiving a progress or final payment from the State.",
+            "interest": {
+              "kind": "none",
+              "annualPct": null,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": null,
+              "text": "§15-226 states no interest for a late payment to a sub.",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "Md. Code, State Fin. & Proc. §15-226",
+              "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gsf&section=15-226&enactments=false",
+              "quote": "within 10 days of receiving a progress or final payment from the State.",
+              "verified": "2026-12-16"
+            }
           }
         ],
         "approval": null,
@@ -3194,7 +3447,8 @@
             "plain": "The awarding authority must make each periodic payment within 15 days after receiving the contractor's monthly estimate (30 days for the Commonwealth, including local housing authorities).",
             "cite": "M.G.L. c. 30, §39K",
             "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30/Section39K",
-            "quote": "Within fifteen days (30 days in the case of the commonwealth, including local housing authorities) after receipt from the contractor"
+            "quote": "Within fifteen days (30 days in the case of the commonwealth, including local housing authorities) after receipt from the contractor",
+            "via": "contract-clause"
           }
         ],
         "approval": {
@@ -3254,7 +3508,8 @@
             "plain": "The contract may allow at most 30 days to submit each monthly application, 15 days to approve or reject it, and 45 days after approval to pay.",
             "cite": "M.G.L. c. 149, §29E(c)",
             "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter149/Section29E",
-            "quote": "(ii) for approval or rejection, 15 days after submission; (iii) for payment, 45 days after approval,"
+            "quote": "(ii) for approval or rejection, 15 days after submission; (iii) for payment, 45 days after approval,",
+            "via": "contract-clause"
           },
           {
             "who": "prime-sub",
@@ -3265,7 +3520,8 @@
             "plain": "The same maximums apply down the chain, except that each tier below the owner may take 7 more days to approve or reject than the tier above.",
             "cite": "M.G.L. c. 149, §29E(c)",
             "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter149/Section29E",
-            "quote": "may be extended by 7 days more than the time period applicable to the person at the tier of contract above the person;"
+            "quote": "may be extended by 7 days more than the time period applicable to the person at the tier of contract above the person;",
+            "via": "contract-clause"
           }
         ],
         "approval": {
@@ -3397,7 +3653,8 @@
             "plain": "Municipal contracts must require the prime to pay subs within 10 days after the prime receives payment for undisputed work.",
             "cite": "Minn. Stat. §471.425, subd. 4a",
             "url": "https://www.revisor.mn.gov/statutes/cite/471.425",
-            "quote": "Each contract of a municipality must require the prime contractor to pay any subcontractor within ten days of the prime contractor's receipt of payment from the municipality"
+            "quote": "Each contract of a municipality must require the prime contractor to pay any subcontractor within ten days of the prime contractor's receipt of payment from the municipality",
+            "via": "contract-clause"
           },
           {
             "who": "sub-sub",
@@ -3408,7 +3665,26 @@
             "plain": "Every building and construction contract is deemed to require all subs to pay their subs and suppliers within 10 days of receiving payment for undisputed work.",
             "cite": "Minn. Stat. §337.10, subd. 3",
             "url": "https://www.revisor.mn.gov/statutes/cite/337.10",
-            "quote": "to promptly pay any subcontractor or material supplier contract within ten days of receipt by the party responsible for payment"
+            "quote": "to promptly pay any subcontractor or material supplier contract within ten days of receipt by the party responsible for payment",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 18,
+              "monthlyPct": 1.5,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "On any undisputed amount not paid on time; minimum $10 per month on an unpaid balance of $100 or more",
+              "text": "interest of 1-1/2 percent per month",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "Minn. Stat. §337.10, subd. 3",
+              "url": "https://www.revisor.mn.gov/statutes/cite/337.10",
+              "quote": "to pay interest of 1-1/2 percent per month to the party requesting payment on any undisputed amount not paid on time",
+              "verified": "2026-12-16"
+            }
           }
         ],
         "approval": {
@@ -3550,7 +3826,26 @@
             "plain": "The contractor must pay subs and suppliers their pro rata share on receipt of payment. If it fails without reasonable cause to pay within 15 days, it owes a daily penalty.",
             "cite": "Miss. Code §31-5-27",
             "url": "https://codes.findlaw.com/ms/title-31-public-business-bonds-and-obligations/ms-code-sect-31-5-27/",
-            "quote": "within fifteen (15) days after the receipt of payment under the public construction contract"
+            "quote": "within fifteen (15) days after the receipt of payment under the public construction contract",
+            "interest": {
+              "kind": "penalty-daily",
+              "annualPct": null,
+              "monthlyPct": null,
+              "dailyPct": 0.5,
+              "capPct": 15,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "From the end of the 15-day period until fully paid, if the contractor has no reasonable cause",
+              "text": "a penalty of one-half of one percent (1/2 of 1%) per day of the delinquency, no more than 15% of the balance due",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "Miss. Code §31-5-27",
+              "url": "https://codes.findlaw.com/ms/title-31-public-business-bonds-and-obligations/ms-code-sect-31-5-27/",
+              "quote": "a penalty in the amount of one-half of one percent (1/2 of 1%) per day of the delinquency",
+              "verified": "2026-12-01"
+            }
           }
         ],
         "approval": null,
@@ -3570,7 +3865,8 @@
           "referenceUrl": null,
           "cite": "Miss. Code §31-5-25(1)(a)",
           "url": "https://codes.findlaw.com/ms/title-31-public-business-bonds-and-obligations/ms-code-sect-31-5-25/",
-          "quote": "then they shall bear interest from the due date until paid at the rate of one percent (1%) per month until fully paid"
+          "quote": "then they shall bear interest from the due date until paid at the rate of one percent (1%) per month until fully paid",
+          "startShift": -45
         },
         "dispute": "The sub-tier penalty applies only when the contractor fails to pay without reasonable cause. If the contractor is paid less than the full amount, it must pay out what it received pro rata.",
         "payIfPaid": null,
@@ -3813,7 +4109,9 @@
           "referenceUrl": null,
           "cite": "MCA 28-2-2104(1)",
           "url": "https://mca.legmt.gov/bills/mca/title_0280/chapter_0020/part_0210/section_0040/0280-0020-0210-0040.html",
-          "quote": "is delayed by more than 30 days from the date the payment is required by the contract to be made ... at the rate of 1 1/2% a month"
+          "quote": "is delayed by more than 30 days from the date the payment is required by the contract to be made ... at the rate of 1 1/2% a month",
+          "minDaysLate": 30,
+          "verified": "2026-12-16"
         },
         "dispute": "Same as private: written disapproval for listed reasons, withholding limited to the reasonably expected direct cost of fixing the problem.",
         "payIfPaid": null,
@@ -3900,7 +4198,9 @@
           "referenceUrl": null,
           "cite": "MCA 28-2-2104(1)",
           "url": "https://mca.legmt.gov/bills/mca/title_0280/chapter_0020/part_0210/section_0040/0280-0020-0210-0040.html",
-          "quote": "is delayed by more than 30 days from the date the payment is required by the contract to be made ... beginning on the day following the date when the payment is due ... at the rate of 1 1/2% a month or a pro rata fraction of that amount on the unpaid balance"
+          "quote": "is delayed by more than 30 days from the date the payment is required by the contract to be made ... beginning on the day following the date when the payment is due ... at the rate of 1 1/2% a month or a pro rata fraction of that amount on the unpaid balance",
+          "minDaysLate": 30,
+          "verified": "2026-12-16"
         },
         "dispute": "The owner may disapprove a request in writing for listed reasons, such as poor progress, defective or disputed work, unpaid claims or damage to the owner. It may withhold only enough to cover the reasonably expected direct cost of fixing the problem. The rest is approved. A contractor may disapprove a sub's request in writing on the same grounds.",
         "payIfPaid": null,
@@ -4173,7 +4473,27 @@
             "plain": "The contractor must pay each sub and supplier its share within 10 days after it receives the money.",
             "cite": "NRS 338.550(1)",
             "url": "https://www.leg.state.nv.us/nrs/nrs-338.html#NRS338Sec550",
-            "quote": "within 10 days after the contractor receives the money"
+            "quote": "within 10 days after the contractor receives the money",
+            "interest": {
+              "kind": "reference",
+              "annualPct": null,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": 2,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "From the 10th day on the amount delayed, when payment comes more than 10 days after the contractor's failure to pay",
+              "text": "the lowest daily prime rate at the three largest U.S. banks or other financial institutions on the date the contract was signed, plus 2 percent",
+              "referenceName": "lowest daily prime rate at the three largest U.S. banks on the contract date",
+              "referenceUrl": null,
+              "cite": "NRS 338.565(1)",
+              "url": "https://www.leg.state.nv.us/nrs/nrs-338.html#NRS338Sec565",
+              "quote": "interest from the 10th day on the amount delayed, at a rate equal to the lowest daily prime rate at the three largest banks or other financial institutions of the United States on the date the contract was executed plus 2 percent",
+              "verified": "2026-12-16",
+              "noFigure": "The rate is fixed by the prime rate on the date the contract was signed, and the section owes it only when payment comes more than 10 days after the failure to pay. Read NRS 338.565 for the count."
+            }
           }
         ],
         "approval": {
@@ -4728,7 +5048,26 @@
             "plain": "The contractor must pay its subs and suppliers their share within 7 calendar days after receiving any payment from the public owner.",
             "cite": "N.Y. Gen. Mun. Law 106-b; N.Y. State Fin. Law 139-f",
             "url": "https://www.nysenate.gov/legislation/laws/STF/139-F",
-            "quote": "Within seven calendar days of the receipt of any payment from the public owner"
+            "quote": "Within seven calendar days of the receipt of any payment from the public owner",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 12,
+              "monthlyPct": 1,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": true,
+              "startsText": "From the day after the 7-day period ends until payment",
+              "text": "one percent a month or fraction of a month on the unpaid balance (the rate in Gen. Bus. Law 756-b(1)(b)), or a higher rate in the contract",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "N.Y. State Fin. Law 139-f; N.Y. Gen. Mun. Law 106-b; N.Y. Gen. Bus. Law 756-b(1)(b)",
+              "url": "https://www.nysenate.gov/legislation/laws/GBS/756-B",
+              "quote": "at the rate of one percent a month or fraction of a month on the unpaid balance, or at a higher rate consistent with the construction contract",
+              "verified": "2026-12-16"
+            }
           }
         ],
         "approval": {
@@ -4778,6 +5117,10 @@
           {
             "label": "N.Y. State Fin. Law 179-g",
             "url": "https://www.nysenate.gov/legislation/laws/STF/179-G"
+          },
+          {
+            "label": "N.Y. Gen. Bus. Law 756-b",
+            "url": "https://www.nysenate.gov/legislation/laws/GBS/756-B"
           }
         ],
         "notes": "Two owner regimes with the same 30-day count: local (GML 106-b, from requisition; 45 days where an elected official approves progress payments; New York City excluded from these 106-b deadlines and has its own rules, not read) and state agency (SFL 179-f, from proper invoice; 75 days for final payment on highway construction). Days exclude legal holidays. The tax.ny.gov rate page is quarter-specific (Oct-Dec 2026, overpayment rate 6% per search snippet; page not fetched). GML 106-b also delays interest until 10 days after required state funds are received. Sub interest uses GBL 756-b(1)(b): 1% a month.",
@@ -5031,7 +5374,26 @@
             "plain": "A business paid by the agency must pay its subcontractors and suppliers within 45 days after it is paid, unless their contract says otherwise.",
             "cite": "N.D.C.C. 13-01.1-06",
             "url": "https://www.ndlegis.gov/cencode/t13c01-1.pdf",
-            "quote": "shall pay such subcontractor or supplier within forty-five days after payment from such agency"
+            "quote": "shall pay such subcontractor or supplier within forty-five days after payment from such agency",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 21,
+              "monthlyPct": 1.75,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "every-45-days",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "Owed when the sub is not paid within 45 days after the business is paid; counted here from the day after that",
+              "text": "one and three-fourths percent per month, unless the contract says otherwise",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "N.D.C.C. 13-01.1-06, 13-01.1-02, 13-01.1-03",
+              "url": "https://www.ndlegis.gov/cencode/t13c01-1.pdf",
+              "quote": "Interest at the rate specified in section 13-01.1-02 accrues and is due any subcontractor or supplier who is not paid within forty-five days after the business receives payment",
+              "verified": "2026-12-16"
+            }
           }
         ],
         "approval": null,
@@ -5041,7 +5403,7 @@
           "monthlyPct": 1.75,
           "dailyPct": null,
           "capPct": null,
-          "compounding": "not-stated",
+          "compounding": "every-45-days",
           "refAdd": null,
           "refMult": null,
           "wholeMonths": null,
@@ -5051,7 +5413,9 @@
           "referenceUrl": null,
           "cite": "N.D.C.C. 13-01.1-02, 13-01.1-03",
           "url": "https://www.ndlegis.gov/cencode/t13c01-1.pdf",
-          "quote": "at the rate of one and three-fourths percent per month, unless a different rate is specified within the contract upon which the claim is based"
+          "quote": "at the rate of one and three-fourths percent per month, unless a different rate is specified within the contract upon which the claim is based",
+          "startShift": -45,
+          "verified": "2026-12-16"
         },
         "dispute": "If late payment comes from a dispute over the amount due or contract compliance, the interest rules do not apply. If the dispute is settled in the business's (or sub's) favor, interest accrues and compounds.",
         "payIfPaid": null,
@@ -5065,7 +5429,7 @@
             "url": "https://www.ndlegis.gov/cencode/t13c01-1.pdf"
           }
         ],
-        "notes": "Sub interest uses the same 1.75% per month rate and is due if the sub is not paid within 45 days after the business is paid. The chapter is a general purchasing statute, not construction-specific, and does not address lower-tier subs. The 45-day compounding period does not fit the schema options, so compounding is set to not-stated.",
+        "notes": "Sub interest uses the same 1.75% per month rate and is due if the sub is not paid within 45 days after the business is paid. The chapter is a general purchasing statute, not construction-specific, and does not address lower-tier subs.",
         "verified": "2026-12-01"
       },
       "private": {
@@ -5119,7 +5483,26 @@
             "plain": "The contractor must pay subs and suppliers within 10 calendar days after the owner pays it. Late payments bear 18% a year from the 11th day.",
             "cite": "R.C. 4113.61(A)(1)",
             "url": "https://codes.ohio.gov/ohio-revised-code/section-4113.61",
-            "quote": "the contractor, within ten calendar days after receipt of payment from the owner for improvements to property, shall pay"
+            "quote": "the contractor, within ten calendar days after receipt of payment from the owner for improvements to property, shall pay",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 18,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "From the 11th day after the payer received its own payment, until full payment",
+              "text": "eighteen per cent per annum of the payment due",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "R.C. 4113.61(A)(1)",
+              "url": "https://codes.ohio.gov/ohio-revised-code/section-4113.61",
+              "quote": "interest in the amount of eighteen per cent per annum of the payment due, beginning on the eleventh day following the receipt of payment",
+              "verified": "2026-12-16"
+            }
           },
           {
             "who": "sub-sub",
@@ -5130,7 +5513,26 @@
             "plain": "Each sub must pay its lower-tier subs and suppliers within 10 calendar days after it is paid, with 18% a year interest from the 11th day.",
             "cite": "R.C. 4113.61(A)(2)",
             "url": "https://codes.ohio.gov/ohio-revised-code/section-4113.61",
-            "quote": "within ten calendar days after receipt of payment from the contractor, other subcontractor, material supplier, lower tier subcontractor, or lower tier material supplier for improvements to property"
+            "quote": "within ten calendar days after receipt of payment from the contractor, other subcontractor, material supplier, lower tier subcontractor, or lower tier material supplier for improvements to property",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 18,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "From the 11th day after the payer received its own payment, until full payment",
+              "text": "eighteen per cent per annum of the payment due",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "R.C. 4113.61(A)(2)",
+              "url": "https://codes.ohio.gov/ohio-revised-code/section-4113.61",
+              "quote": "interest in the amount of eighteen per cent per annum of the payment due, beginning on the eleventh day following the receipt of payment",
+              "verified": "2026-12-16"
+            }
           }
         ],
         "approval": {
@@ -5269,7 +5671,27 @@
             "plain": "On contracts over $25,000, the owner must make progress payments within 30 calendar days after a proper invoice.",
             "cite": "61 O.S. 223(A)",
             "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
-            "quote": "an owner shall make progress payments to the prime contractor for work performed and materials properly stored, within thirty (30) calendar days after a proper invoice is submitted"
+            "quote": "an owner shall make progress payments to the prime contractor for work performed and materials properly stored, within thirty (30) calendar days after a proper invoice is submitted",
+            "interest": {
+              "kind": "reference",
+              "annualPct": null,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "Under the referenced section, interest is calculated from the 30th day after the proper invoice is received if payment has not gone out by close of business on the 45th day.",
+              "text": "interest pursuant to Section 41.4b of Title 62 (now 62 O.S. 34.72): an annualized rate based on an average of the interest rate for thirty-day time deposits of state funds during the last calendar quarter of the last preceding fiscal year, as reported by the State Treasurer",
+              "referenceName": "Average rate on 30-day time deposits of state funds, last calendar quarter of the prior fiscal year, as reported by the Oklahoma State Treasurer",
+              "referenceUrl": null,
+              "cite": "61 O.S. 225(E); 62 O.S. 34.72",
+              "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os62.pdf",
+              "quote": "Such interest shall be at an annualized rate based on an average of the interest rate for thirty-day time deposits of state funds during the last calendar quarter of the last preceding fiscal year, as reported by the State Treasurer.",
+              "verified": "2026-12-01",
+              "minDaysLate": 15
+            }
           },
           {
             "who": "prime-sub",
@@ -5280,7 +5702,26 @@
             "plain": "The prime must pay a sub or supplier that performed within 10 calendar days after the prime is paid for that work.",
             "cite": "61 O.S. 224(A)",
             "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
-            "quote": "no later than ten (10) calendar days after the prime contractor receives its corresponding payment for the work performed"
+            "quote": "no later than ten (10) calendar days after the prime contractor receives its corresponding payment for the work performed",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 18,
+              "monthlyPct": 1.5,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "When the prime fails to pay the sub on time",
+              "text": "interest at the rate of one and one-half percent (1 1/2%) per month",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "61 O.S. 225(E)",
+              "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+              "quote": "such payment to a subcontractor shall bear interest at the rate of one and one-half percent (1 1/2%) per month",
+              "verified": "2026-12-16"
+            }
           },
           {
             "who": "sub-sub",
@@ -5291,7 +5732,26 @@
             "plain": "A sub-subcontractor or supplier is entitled to payment within 7 calendar days after the sub is paid.",
             "cite": "61 O.S. 224(B)",
             "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
-            "quote": "entitled to receive payment no later than seven (7) calendar days after subcontractor receives its corresponding payment for the work performed"
+            "quote": "entitled to receive payment no later than seven (7) calendar days after subcontractor receives its corresponding payment for the work performed",
+            "interest": {
+              "kind": "none",
+              "annualPct": null,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": null,
+              "text": "The 1.5% a month rule in 61 O.S. 225(E) names a prime contractor paying a subcontractor. The section states no rate for this step.",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "61 O.S. 225(E)",
+              "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+              "quote": "If a prime contractor fails to timely pay a subcontractor",
+              "verified": "2026-12-16"
+            }
           }
         ],
         "approval": {
@@ -5412,7 +5872,28 @@
             "plain": "The public contract must require the contractor to pay first-tier subs within 10 days out of what the agency pays it.",
             "cite": "ORS 279C.580(3)(a)",
             "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors279C.html",
-            "quote": "obligates the contractor to pay the first-tier subcontractor for satisfactory performance under the subcontract within 10 days out of amounts the contracting agency pays to the contractor"
+            "quote": "obligates the contractor to pay the first-tier subcontractor for satisfactory performance under the subcontract within 10 days out of amounts the contracting agency pays to the contractor",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 9,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "Owed only if payment has not come within 30 days after the payer was paid; then it runs from the end of the 10-day period",
+              "text": "nine percent per annum on the amount due",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "ORS 279C.515(2)",
+              "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors279C.html",
+              "quote": "The rate of interest on the amount due is nine percent per annum. The amount of interest may not be waived.",
+              "verified": "2026-12-16",
+              "minDaysLate": 20
+            },
+            "via": "contract-clause"
           },
           {
             "who": "sub-sub",
@@ -5423,7 +5904,28 @@
             "plain": "The same 10-day payment and interest clauses must flow down to every lower-tier subcontract and supplier.",
             "cite": "ORS 279C.580(4)",
             "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors279C.html",
-            "quote": "to require each of the first-tier subcontractors subcontractors to include such clauses in the first-tier subcontractors subcontracts with each lower-tier subcontractor or supplier"
+            "quote": "to require each of the first-tier subcontractors subcontractors to include such clauses in the first-tier subcontractors subcontracts with each lower-tier subcontractor or supplier",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 9,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "For a sub paid by a first-tier sub: owed only if payment has not come within 30 days after the payer was paid; then it runs from the end of the 10-day period",
+              "text": "nine percent per annum on the amount due",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "ORS 279C.515(2)",
+              "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors279C.html",
+              "quote": "The rate of interest on the amount due is nine percent per annum. The amount of interest may not be waived.",
+              "verified": "2026-12-16",
+              "minDaysLate": 20
+            },
+            "via": "contract-clause"
           }
         ],
         "approval": {
@@ -5578,7 +6080,26 @@
             "plain": "The contractor must pay each sub its share 14 days after it receives a progress payment, unless withholding for a good-faith claim.",
             "cite": "62 Pa.C.S. 3933(c)",
             "url": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=PDF&ttl=62&div=0&chapter=39&section=33&subsctn=0",
-            "quote": "the full or proportional amount received for each such subcontractor's work and material, based on work completed or services provided under the subcontract, 14 days after receipt of a progress payment."
+            "quote": "the full or proportional amount received for each such subcontractor's work and material, based on work completed or services provided under the subcontract, 14 days after receipt of a progress payment.",
+            "interest": {
+              "kind": "reference",
+              "annualPct": null,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "From the due date. If the contract has no grace period, no interest is owed when payment is made by the 15th calendar day after the due date.",
+              "text": "the rate determined by the Secretary of Revenue for interest payments on overdue taxes or the refund of taxes as provided in sections 806 and 806.1 of The Fiscal Code",
+              "referenceName": "Pennsylvania Department of Revenue interest rate on overdue taxes (Fiscal Code 806, 806.1)",
+              "referenceUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/otherforms/documents/rev-1611.pdf",
+              "cite": "62 Pa.C.S. 3932(c)-(d); 62 Pa.C.S. 3933(d)-(e)",
+              "url": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=PDF&ttl=62&div=0&chapter=39&section=32&subsctn=0",
+              "quote": "the interest shall be computed at the rate determined by the Secretary of Revenue for interest payments on overdue taxes or the refund of taxes",
+              "verified": "2026-12-16"
+            }
           },
           {
             "who": "sub-sub",
@@ -5589,7 +6110,26 @@
             "plain": "Each sub must in turn pay its own subs 14 days after it is paid.",
             "cite": "62 Pa.C.S. 3933(c)",
             "url": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=PDF&ttl=62&div=0&chapter=39&section=33&subsctn=0",
-            "quote": "a contractor shall pay to the subcontractor, and each subcontractor shall in turn pay to its subcontractors"
+            "quote": "a contractor shall pay to the subcontractor, and each subcontractor shall in turn pay to its subcontractors",
+            "interest": {
+              "kind": "reference",
+              "annualPct": null,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "From the due date. If the contract has no grace period, no interest is owed when payment is made by the 15th calendar day after the due date.",
+              "text": "the rate determined by the Secretary of Revenue for interest payments on overdue taxes or the refund of taxes as provided in sections 806 and 806.1 of The Fiscal Code",
+              "referenceName": "Pennsylvania Department of Revenue interest rate on overdue taxes (Fiscal Code 806, 806.1)",
+              "referenceUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/otherforms/documents/rev-1611.pdf",
+              "cite": "62 Pa.C.S. 3932(c)-(d); 62 Pa.C.S. 3933(d)-(e)",
+              "url": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=PDF&ttl=62&div=0&chapter=39&section=32&subsctn=0",
+              "quote": "the interest shall be computed at the rate determined by the Secretary of Revenue for interest payments on overdue taxes or the refund of taxes",
+              "verified": "2026-12-16"
+            }
           }
         ],
         "approval": {
@@ -5615,7 +6155,8 @@
           "referenceUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/otherforms/documents/rev-1611.pdf",
           "cite": "62 Pa.C.S. 3932(c)-(d); 62 Pa.C.S. 3933(d)-(e)",
           "url": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=PDF&ttl=62&div=0&chapter=39&section=32&subsctn=0",
-          "quote": "the interest shall be computed at the rate determined by the Secretary of Revenue for interest payments on overdue taxes or the refund of taxes"
+          "quote": "the interest shall be computed at the rate determined by the Secretary of Revenue for interest payments on overdue taxes or the refund of taxes",
+          "minDaysLate": 15
         },
         "dispute": "The agency may withhold for deficiency items per the contract but must pay all other completed items. Contractors may withhold from the sub responsible and must notify within 15 calendar days of the agency's notice.",
         "payIfPaid": null,
@@ -5677,7 +6218,28 @@
             "plain": "Unless agreed otherwise, the owner must pay interim and final invoices 20 days after the billing period ends or 20 days after the invoice is delivered, whichever is later.",
             "cite": "73 P.S. 505(c)",
             "url": "https://codes.findlaw.com/pa/title-73-ps-trade-and-commerce/pa-st-sect-73-505/",
-            "quote": "payment of interim and final invoices shall be due from the owner 20 days after the end of a billing period or 20 days after delivery of the invoice, whichever is later."
+            "quote": "payment of interim and final invoices shall be due from the owner 20 days after the end of a billing period or 20 days after delivery of the invoice, whichever is later.",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 12,
+              "monthlyPct": 1,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": true,
+              "startsText": "From the 8th day after the due date, if not paid within 7 days of it",
+              "text": "1% per month or fraction of a month on the balance that is at the time due and owing, except as otherwise agreed by the parties",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "73 P.S. 505(d)",
+              "url": "https://codes.findlaw.com/pa/title-73-ps-trade-and-commerce/pa-st-sect-73-505/",
+              "quote": "the owner shall pay the contractor, beginning on the eighth day, interest at the rate of 1% per month or fraction of a month on the balance that is at the time due and owing.",
+              "verified": "2026-12-01",
+              "startShift": 7,
+              "minDaysLate": 7
+            }
           },
           {
             "who": "prime-sub",
@@ -5797,7 +6359,27 @@
             "plain": "The state must pay bills within 30 calendar days of a proper invoice, or by the contract's periodic payment dates.",
             "cite": "R.I. Gen. Laws 42-11.1-3(a)",
             "url": "https://webserver.rilegislature.gov/Statutes/TITLE42/42-11.1/42-11.1-3.htm",
-            "quote": "All bills shall be paid within thirty (30) calendar days of receipt of a proper invoice or other contractual dates for periodic payments"
+            "quote": "All bills shall be paid within thirty (30) calendar days of receipt of a proper invoice or other contractual dates for periodic payments",
+            "interest": {
+              "kind": "reference",
+              "annualPct": null,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "monthly",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "From the day after the required payment date, which the interest section sets at 30 working days after the invoice",
+              "text": "a rate equal to the prime interest rate as reported on the money market page of the Wall Street Journal published on the first regular business day of each month. Unpaid interest shall compound every month overdue.",
+              "referenceName": "Prime rate on the Wall Street Journal money market page, first regular business day of each month",
+              "referenceUrl": null,
+              "cite": "R.I. Gen. Laws 42-11.1-6",
+              "url": "https://webserver.rilegislature.gov/Statutes/TITLE42/42-11.1/42-11.1-6.htm",
+              "quote": "Interest shall be paid at a rate equal to the prime interest rate as reported on the money market page of the Wall Street Journal published on the first regular business day of each month.",
+              "verified": "2026-12-16",
+              "noFigure": "The statute sets payment at 30 calendar days but starts interest after 30 working days. The calculator counts calendar days here, so it shows no figure."
+            }
           },
           {
             "who": "prime-sub",
@@ -5808,7 +6390,26 @@
             "plain": "Contractors must pay subs within 7 days after the state pays them, less allowed set-offs.",
             "cite": "R.I. Gen. Laws 42-11.1-3(b)",
             "url": "https://webserver.rilegislature.gov/Statutes/TITLE42/42-11.1/42-11.1-3.htm",
-            "quote": "Each contractor shall make payment to subcontractors within seven (7) days of receipt of payment by the state"
+            "quote": "Each contractor shall make payment to subcontractors within seven (7) days of receipt of payment by the state",
+            "interest": {
+              "kind": "none",
+              "annualPct": null,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": null,
+              "text": "The statute states no interest for a late payment to a sub.",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "R.I. Gen. Laws 42-11.1-3(b)",
+              "url": "https://webserver.rilegislature.gov/Statutes/TITLE42/42-11.1/42-11.1-3.htm",
+              "quote": "Each contractor shall make payment to subcontractors within seven (7) days of receipt of payment by the state",
+              "verified": "2026-12-01"
+            }
           }
         ],
         "approval": {
@@ -6069,7 +6670,27 @@
             "plain": "The agency must pay on the contract date. If none, it must pay within 45 days after it receives and accepts the work in writing and gets the invoice.",
             "cite": "SDCL 5-26-2",
             "url": "https://sdlegislature.gov/Statutes/5-26-2",
-            "quote": "within forty - five days after receipt and written acceptance of property or services and receipt of the invoice covering the delivered items or services"
+            "quote": "within forty - five days after receipt and written acceptance of property or services and receipt of the invoice covering the delivered items or services",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 10,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "If not paid within 45 days, from the 30th day after receipt of the work and the invoice. Interest under $5 is not owed.",
+              "text": "the Category B rate of interest as established in 54-3-16 or at the rate specified by contract; Category B rate of interest is ten percent per year",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "SDCL 5-26-3; SDCL 54-3-16(2)",
+              "url": "https://sdlegislature.gov/Statutes/5-26-3",
+              "quote": "Any proper invoice not paid within forty-five days shall accrue interest beginning on the thirtieth day after receipt of property or service and receipt of the invoice",
+              "verified": "2026-12-16",
+              "startShift": -16
+            }
           },
           {
             "who": "prime-sub",
@@ -6106,7 +6727,8 @@
           "referenceUrl": null,
           "cite": "SDCL 5-26-3; SDCL 5-26-6; SDCL 54-3-16(2)",
           "url": "https://sdlegislature.gov/Statutes/5-26-3",
-          "quote": "Interest shall accrue and be charged on any payment overdue under 5-26-2 at the Category B rate of interest as established in 54-3-16 or at the rate specified by contract."
+          "quote": "Interest shall accrue and be charged on any payment overdue under 5-26-2 at the Category B rate of interest as established in 54-3-16 or at the rate specified by contract.",
+          "verified": "2026-12-16"
         },
         "dispute": "No interest accrues if late payment results from a dispute over the amount due or contract compliance, provided the agency gave timely written notice of the dispute.",
         "payIfPaid": null,
@@ -6178,7 +6800,26 @@
             "plain": "A business paid by a state agency must pay its subs and suppliers within 30 days after it is paid, with 1.5% per month interest from day 31.",
             "cite": "T.C.A. 12-4-707",
             "url": "https://codes.findlaw.com/tn/title-12-public-property-printing-and-contracts/tn-code-sect-12-4-707/",
-            "quote": "shall pay the subcontractor or supplier within thirty (30) days after receiving payment from the agency."
+            "quote": "shall pay the subcontractor or supplier within thirty (30) days after receiving payment from the agency.",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 18,
+              "monthlyPct": 1.5,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "From the 31st day after the business is paid",
+              "text": "one and one-half percent (1 1/2%) per month",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "T.C.A. 12-4-707(b)",
+              "url": "https://codes.findlaw.com/tn/title-12-public-property-printing-and-contracts/tn-code-sect-12-4-707/",
+              "quote": "Interest shall accrue and be charged on payments overdue under 12-4-703 at one and one-half percent (1 1/2%) per month beginning on the day after payment is due.",
+              "verified": "2026-12-01"
+            }
           }
         ],
         "approval": null,
@@ -6188,7 +6829,7 @@
           "monthlyPct": 1.5,
           "dailyPct": null,
           "capPct": null,
-          "compounding": "not-stated",
+          "compounding": "every-60-days",
           "refAdd": null,
           "refMult": null,
           "wholeMonths": null,
@@ -6616,7 +7257,27 @@
             "plain": "After a Utah state agency or a U.S. agency pays, the contractor must pay its subcontractors and suppliers within 30 days. Late amounts earn 15.5% a year unless the subcontract says otherwise.",
             "cite": "Utah Code § 15-6-5",
             "url": "https://le.utah.gov/xcode/Title15/Chapter6/C15-6_1800010118000101.pdf",
-            "quote": "shall pay such subcontractor or supplier within 30 days after payment from such agency. Interest at the rate of 15.5% per annum shall accrue"
+            "quote": "shall pay such subcontractor or supplier within 30 days after payment from such agency. Interest at the rate of 15.5% per annum shall accrue",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 15.5,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "Owed only if the sub is not paid within 45 days after the payer was paid; then it runs from the 31st day",
+              "text": "15.5% per annum, unless the contract says otherwise",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "Utah Code § 15-6-5",
+              "url": "https://le.utah.gov/xcode/Title15/Chapter6/C15-6_1800010118000101.pdf",
+              "quote": "Interest begins to accrue on the 31st day at the rate specified in this subsection.",
+              "verified": "2026-12-16",
+              "minDaysLate": 15
+            }
           }
         ],
         "approval": null,
@@ -6626,7 +7287,7 @@
           "monthlyPct": null,
           "dailyPct": null,
           "capPct": null,
-          "compounding": "not-stated",
+          "compounding": "every-60-days",
           "refAdd": 2,
           "refMult": null,
           "wholeMonths": null,
@@ -6662,7 +7323,7 @@
             "url": "https://le.utah.gov/xcode/Title13/Chapter8/C13-8-S5_2023022720230227.html"
           }
         ],
-        "notes": "Compounding: § 15-6-3(2) adds unpaid interest to principal at the end of each 60-day period (no schema option for that). § 15-6-5 is internally odd: pay within 30 days, interest due if unpaid within 45 days, accruing from day 31 at 15.5% per annum. The IRS quarterly rates page was not fetched. Utah Code § 58-55-603 (see private) also requires contractors to pay subs within 30 days of receiving construction funds at 1%/month and does not exclude public work. Retention on public and private nonresidential work is in § 13-8-5 (5% cap, release within 45 days). No county/city payment deadline found in this chapter. Chapter last amended 1989; FindLaw shows § 15-6-5 current as of 2025-01-01.",
+        "notes": "Compounding: § 15-6-3(2) adds unpaid interest to principal at the end of each 60-day period. § 15-6-5 is internally odd: pay within 30 days, interest due if unpaid within 45 days, accruing from day 31 at 15.5% per annum. The IRS quarterly rates page was not fetched. Utah Code § 58-55-603 (see private) also requires contractors to pay subs within 30 days of receiving construction funds at 1%/month and does not exclude public work. Retention on public and private nonresidential work is in § 13-8-5 (5% cap, release within 45 days). No county/city payment deadline found in this chapter. Chapter last amended 1989; FindLaw shows § 15-6-5 current as of 2025-01-01.",
         "verified": "2026-12-01"
       },
       "private": {
@@ -6886,7 +7547,27 @@
             "plain": "A state agency must pay by the contract payment date, or if none, 30 days after the later of receiving a proper invoice or the goods or services.",
             "cite": "Va. Code §§ 2.2-4347, 2.2-4350",
             "url": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4347/",
-            "quote": "the date on which payment is due under the terms of a contract for provision of goods or services"
+            "quote": "the date on which payment is due under the terms of a contract for provision of goods or services",
+            "interest": {
+              "kind": "reference",
+              "annualPct": null,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "on amounts unpaid after seven days following the payment date",
+              "text": "the base rate on corporate loans (prime rate) at large United States money center commercial banks as reported daily in The Wall Street Journal; lower rate if split; not above the rate under § 58.1-1812",
+              "referenceName": "Wall Street Journal prime rate (state agencies)",
+              "referenceUrl": "https://www.federalreserve.gov/releases/h15/",
+              "cite": "Va. Code § 2.2-4355",
+              "url": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4355/",
+              "quote": "the base rate on corporate loans (prime rate) at large United States money center commercial banks",
+              "verified": "2026-12-16",
+              "noFigure": "The section covers amounts unpaid after 7 days following the payment date and does not say whether the count goes back to that date."
+            }
           },
           {
             "who": "prime-sub",
@@ -6897,7 +7578,27 @@
             "plain": "Within 7 days after being paid, the contractor must pay the subcontractor its share or notify the agency and sub in writing of its intent to withhold and why. Unpaid amounts then earn 1% a month unless the contract sets another rate.",
             "cite": "Va. Code § 2.2-4354",
             "url": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4354/",
-            "quote": "within seven days after receipt of amounts paid to the contractor by the state agency or local government"
+            "quote": "within seven days after receipt of amounts paid to the contractor by the state agency or local government",
+            "interest": {
+              "kind": "fixed",
+              "annualPct": 12,
+              "monthlyPct": 1,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "On amounts unpaid after seven days following the contractor's receipt of payment",
+              "text": "one percent per month, unless the contract sets another rate",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "Va. Code § 2.2-4354(4), (5)",
+              "url": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4354/",
+              "quote": "Unless otherwise provided under the terms of this contract, interest shall accrue at the rate of one percent per month.",
+              "verified": "2026-12-16"
+            },
+            "via": "contract-clause"
           }
         ],
         "approval": {
@@ -6977,7 +7678,8 @@
             "plain": "The owner must pay the general contractor within 60 days of receiving an invoice for satisfactorily completed work, or give written notice of withholding within 45 days.",
             "cite": "Va. Code § 11-4.6(B)(1)",
             "url": "https://law.lis.virginia.gov/vacode/title11/chapter2/section11-4.6/",
-            "quote": "requires the owner to pay such general contractor within 60 days of the receipt of an invoice"
+            "quote": "requires the owner to pay such general contractor within 60 days of the receipt of an invoice",
+            "via": "contract-clause"
           },
           {
             "who": "prime-sub",
@@ -6988,7 +7690,8 @@
             "plain": "The general contractor must pay the sub by the earlier of 60 days after the sub's invoice for satisfactory work or 7 days after the owner pays for that work. Notice of withholding is due within 50 days of the invoice.",
             "cite": "Va. Code § 11-4.6(B)(2)",
             "url": "https://law.lis.virginia.gov/vacode/title11/chapter2/section11-4.6/",
-            "quote": "within the earlier of (i) 60 days of the receipt of an invoice"
+            "quote": "within the earlier of (i) 60 days of the receipt of an invoice",
+            "via": "contract-clause"
           }
         ],
         "approval": {
@@ -7014,7 +7717,9 @@
           "referenceUrl": "https://www.federalreserve.gov/releases/h15/",
           "cite": "Va. Code § 11-4.6(B)",
           "url": "https://law.lis.virginia.gov/vacode/title11/chapter2/section11-4.6/",
-          "quote": "shall result in interest penalties consistent with § 2.2-4355"
+          "quote": "shall result in interest penalties consistent with § 2.2-4355",
+          "noFigure": "The section points to the state-agency rule, which covers amounts unpaid after 7 days following the payment date, and does not say how the count works between private parties.",
+          "verified": "2026-12-16"
         },
         "dispute": "Owner and contractor are not liable for amounts reducible because of the other party's contract noncompliance, if written notice of withholding is given (45 days owner, 50 days contractor).",
         "payIfPaid": "Payment by the owner is not a condition precedent to paying a subcontractor, unless the party contracting with the contractor is insolvent or a bankruptcy debtor; contrary provisions are unenforceable.",
@@ -7065,7 +7770,27 @@
             "plain": "A contractor paid for public work must pay each subcontractor its share within 10 days after receiving the payment.",
             "cite": "RCW 39.04.250(1)",
             "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=39.04.250",
-            "quote": "not later than ten days after the receipt of the payment"
+            "quote": "not later than ten days after the receipt of the payment",
+            "interest": {
+              "kind": "reference",
+              "annualPct": null,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": "For every month and portion of a month that payment is not made",
+              "text": "interest at the highest rate allowed under RCW 19.52.025, for every month and portion thereof",
+              "referenceName": "highest rate allowed under RCW 19.52.025, filed monthly by the state treasurer",
+              "referenceUrl": null,
+              "cite": "RCW 39.04.250(3)",
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=39.04.250",
+              "quote": "for every month and portion thereof that payment including retainage is not made, interest at the highest rate allowed under RCW 19.52.025",
+              "verified": "2026-12-16",
+              "noFigure": "The rate changes monthly and is published in the Washington State Register. We have not confirmed the current one on an official page."
+            }
           }
         ],
         "approval": {
@@ -7155,7 +7880,26 @@
             "plain": "A state agency must issue payment within 45 days after it receives a legitimate uncontested invoice. Late payments must be reported to the State Auditor; the Act sets no interest.",
             "cite": "W. Va. Code § 12-10-3(b)",
             "url": "https://code.wvlegislature.gov/pdf/12-10/",
-            "quote": "a payment shall be issued in payment thereof within 45 days after a legitimate claim for payment is received by the state agency"
+            "quote": "a payment shall be issued in payment thereof within 45 days after a legitimate claim for payment is received by the state agency",
+            "interest": {
+              "kind": "none",
+              "annualPct": null,
+              "monthlyPct": null,
+              "dailyPct": null,
+              "capPct": null,
+              "compounding": "not-stated",
+              "refAdd": null,
+              "refMult": null,
+              "wholeMonths": null,
+              "startsText": null,
+              "text": "The 45-day rule for state agencies sets no interest. Interest at the Tax Commissioner's rate applies to counties and municipalities, from the 61st day after the invoice was received.",
+              "referenceName": null,
+              "referenceUrl": null,
+              "cite": "W. Va. Code §§ 12-10-3, 7-5-7",
+              "url": "https://code.wvlegislature.gov/pdf/12-10/",
+              "quote": "interest shall be calculated from the sixty-first day after the invoice was received",
+              "verified": "2026-12-16"
+            }
           }
         ],
         "approval": null,
@@ -7174,8 +7918,8 @@
           "referenceName": "West Virginia State Tax Commissioner interest rate under § 11-10-17a",
           "referenceUrl": null,
           "cite": "W. Va. Code §§ 7-5-7, 8-13-22d",
-          "url": "https://code.wvlegislature.gov/8-13-22d/",
-          "quote": ""
+          "url": "https://code.wvlegislature.gov/7-5-7/",
+          "quote": "Any check issued after such sixty days shall include interest at the current rate, as determined by the State Tax Commissioner"
         },
         "dispute": "Only legitimate uncontested invoices qualify. State agencies may refuse illegitimate, erroneous, fraudulent or disputed claims. County and municipal rules do not apply when payment is delayed by unforeseen budgetary constraints.",
         "payIfPaid": null,
@@ -7435,7 +8179,8 @@
             "plain": "The prime contractor must pay a subcontractor or supplier for satisfactory performance within 7 days after the prime receives payment from the agency for that work.",
             "cite": "31 U.S.C. 3905(b); FAR 52.232-27(c)(1)",
             "url": "https://www.law.cornell.edu/uscode/text/31/3905",
-            "quote": "within 7 days out of such amounts as are paid to the prime contractor by the agency"
+            "quote": "within 7 days out of such amounts as are paid to the prime contractor by the agency",
+            "via": "contract-clause"
           },
           {
             "who": "sub-sub",
@@ -7446,7 +8191,8 @@
             "plain": "Each subcontract must flow down the same payment and interest clauses, so a subcontractor must pay its own subcontractors and suppliers within 7 days after it is paid.",
             "cite": "31 U.S.C. 3905(c); FAR 52.232-27(c)(3)",
             "url": "https://www.acquisition.gov/far/52.232-27",
-            "quote": "Require each of its subcontractors to include such clauses in their subcontracts"
+            "quote": "Require each of its subcontractors to include such clauses in their subcontracts",
+            "via": "contract-clause"
           }
         ],
         "approval": {

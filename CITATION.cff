@@ -8,8 +8,8 @@ authors:
     website: "https://os.construction"
 license: CC-BY-4.0
 url: "https://os.construction/tools/prompt-payment-calculator"
-version: "2026-12-11"
-date-released: "2026-12-11"
+version: "2026-12-16"
+date-released: "2026-12-16"
 repository: "https://github.com/os-construction/construction-prompt-payment"
 keywords:
   - prompt payment act
